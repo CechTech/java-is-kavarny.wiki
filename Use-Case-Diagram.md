@@ -1,1 +1,1 @@
-![Use Case Diagram](java-is-kavarny/analytics/use-case-diagram.png)
+![Use Case Diagram](https://github.com/CechTech/java-is-kavarny/blob/feature/analytics/analytics/use-case-diagram.png)
