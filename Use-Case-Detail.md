@@ -1,8 +1,8 @@
-Název: Edit cafe
-Cíl: Spravování kaváren v systému
-Aktéři: Admin
-Vstupní podmínky: Přihlášení, založení kavárny
-Výstup: Úprava kavárny
+Název: Edit cafe/n
+Cíl: Spravování kaváren v systému/n
+Aktéři: Admin/n
+Vstupní podmínky: Přihlášení, založení kavárny/n
+Výstup: Úprava kavárny/n
 
 1. Admin se přihlásí – stisknutí "Přihlášení"
 2. Zadání přezdívky a hesla, stisknutí "Přihlásit"
