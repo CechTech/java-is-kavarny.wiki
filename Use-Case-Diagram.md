@@ -1,1 +1,1 @@
-![](/Users/jiricech/Downloads/Use case diagram-2.png)
+![Use Case Diagram](java-is-kavarny/analytics/use-case-diagram.png)
