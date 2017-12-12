@@ -1,4 +1,4 @@
-# IS pro kávové závisláky – Semestrální práce II – 4IT115 Softwarové inženýrství
+# Wiki – IS pro kávové závisláky
 
 ## Členové týmu
 Jiří Čech  
