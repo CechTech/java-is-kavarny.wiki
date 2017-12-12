@@ -1,4 +1,4 @@
-# Wiki – IS pro kávové závisláky
+# Wiki – IS kavárny
 
 ## Členové týmu
 Jiří Čech  
