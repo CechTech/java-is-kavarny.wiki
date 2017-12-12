@@ -1,4 +1,4 @@
-# Wiki – IS kavárny
+# Wiki – IS Kavárny
 
 ## Členové týmu
 Jiří Čech  
